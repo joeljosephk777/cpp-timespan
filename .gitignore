@@ -1,0 +1,11 @@
+# Compiled binaries
+a.out
+time_span_tests
+*.out
+*.dSYM/
+
+# macOS
+.DS_Store
+
+# IDE
+.vscode/
